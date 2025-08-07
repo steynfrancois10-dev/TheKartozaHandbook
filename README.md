@@ -2,6 +2,28 @@
 
 Organisational Handbook and Technical Docs Repository for Kartoza. Here is where we highlight the procedures, principles and processes related to Development, DevOps and GIS, in line with the organisation's best practices. Please review this content at [https://kartoza.github.io/TheKartozaHandbook](https://kartoza.github.io/TheKartozaHandbook) for more information.
 
+# GitHub Learning Summary
+
+## My Experience Exploring GitHub
+Exploring GitHub has been insightful. It helped me understand how developers collaborate on projects using version control. I practiced using repositories, exploring other users’ work, and making my own contributions.
+
+## What I Learned: Forks, Branches, and Pull Requests
+- **Forks**: A fork is a personal copy of someone else’s repository. I used this to work on a project independently without affecting the original.
+- **Branches**: Branches allow me to work on new features or fixes without touching the main project. This supports safer development and testing.
+- **Pull Requests (PRs)**: PRs are used to propose changes from my fork or branch to the original repository. This is the formal way to contribute to someone else's project.
+
+## Markdown Syntax and Uses
+Markdown is a lightweight markup language used to format text. It’s widely used in GitHub for README files and documentation.
+
+Some common syntax includes:
+- `#` for headings
+- `**bold**` and `*italic*`
+- `-` or `*` for bullet lists
+- `` `code` `` for inline code and triple backticks for code blocks
+
+Markdown helps keep documentation clean, readable, and consistent across projects.
+
+
 ## Building the Kartoza Handbook as a PDF
 
 ### Check out the code
